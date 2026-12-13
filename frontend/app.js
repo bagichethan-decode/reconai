@@ -20,11 +20,9 @@ async function fetchJson(endpoint) {
 
     return response.json();
 }
-
 // ============================================================
 // UTILITIES
 // ============================================================
-
 function setText(id, value) {
     const element =
         document.getElementById(id);
